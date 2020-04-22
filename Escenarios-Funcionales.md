@@ -6,7 +6,7 @@
 
 ![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/AceptarPasajero.PNG)
 ![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/CancelarSolicitud.PNG)
-![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/VerSolicitud.PNG)
+![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/VerSolicitudes.PNG)
 
 ![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/MostrarCalificaci%C3%B3n.png)
 ![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/IniciarSesion.png)

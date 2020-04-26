@@ -3,5 +3,10 @@
 ![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/No_Funcionales/Cancelacion.png)
 ![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/No_Funcionales/Solicitar.png)
 ## Rendimiento.
-![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/No_Funcionales/Ofrecer_Ubicacion.png)
-![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/No_Funcionales/Solicitar_Ubicacion.png)
+![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/No_Funcionales/OfrecerUbicacion.png)
+![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/No_Funcionales/SolicitarUbicacion.png)
+## Escalabilidad.
+![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/No_Funcionales/IngresoMasivo.jpeg)
+## Seguridad.
+![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/No_Funcionales/Login.jpeg)
+![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/No_Funcionales/SolicitaHoraPico.jpeg)

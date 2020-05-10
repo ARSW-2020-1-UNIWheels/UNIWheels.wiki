@@ -11,4 +11,4 @@
 ## Seguridad.
 ![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/No_Funcionales/Login.png)
 ![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/No_Funcionales/CorreoInstitucional.png)
-![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/No_Funcionales/ 	InformacionNecesaria.png)
+![](https://github.com/ARSW-2020-1-UNIWheels/UNIWheels/blob/master/Wiki/No_Funcionales/InformacionNecesaria.png)

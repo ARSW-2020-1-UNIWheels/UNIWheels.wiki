@@ -1,1 +1,7 @@
 ## Usabilidad
+
+## Rendimiento 
+
+## Disponibilidad
+
+## Seguridad

@@ -1,9 +1,4 @@
-## Usabilidad
+A continuación verá los videos que prueban el funcionamiento de los Requerimientos No Funcionales de la aplicación.
 
-[Requerimiento No Funcional 1](https://drive.google.com/drive/folders/1oULa5omsE12px2-9cWB_5KFcQrdREMAo)
+[Videos](https://drive.google.com/drive/folders/1oULa5omsE12px2-9cWB_5KFcQrdREMAo)
 
-## Rendimiento 
-
-## Disponibilidad
-
-## Seguridad
